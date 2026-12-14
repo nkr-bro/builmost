@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bt3m4s1mb5gm8"]
+
+[ext_resource type="Texture2D" uid="uid://fvjiqcwcpwc2" path="res://New Piskel-16.png" id="1_axicr"]
+
+[node name="balka" type="Node2D" unique_id=1968855404]
+
+[node name="NewPiskel16" type="Sprite2D" parent="." unique_id=1752413329]
+texture_filter = 1
+rotation = 1.5707964
+scale = Vector2(1, 5)
+texture = ExtResource("1_axicr")
+
+[node name="Bend" type="Marker2D" parent="." unique_id=106612890]
+position = Vector2(-20, 0)
+
+[node name="Dend" type="Marker2D" parent="." unique_id=424477910]
+texture_filter = 1
+position = Vector2(20, 0)

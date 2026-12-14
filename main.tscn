@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://b22qcghv4f8ca"]
+
+[ext_resource type="Script" uid="uid://dvtjercmg0ghr" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://baodciayniofj" path="res://New Piskel-17.png" id="1_ig7tw"]
+
+[node name="Control" type="Control" unique_id=2126564396]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0xm2m")
+
+[node name="NewPiskel17" type="Sprite2D" parent="." unique_id=366112785]
+texture_filter = 1
+position = Vector2(577, 329)
+scale = Vector2(72.12499, 40.875)
+texture = ExtResource("1_ig7tw")
+
+[node name="Button" type="Button" parent="." unique_id=599792263]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 312.0
+offset_right = 885.0
+offset_bottom = 452.0
+theme_override_font_sizes/font_size = 80
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="." unique_id=427443646]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 485.0
+offset_right = 885.0
+offset_bottom = 625.0
+theme_override_font_sizes/font_size = 80
+text = "QUIT"
+
+[node name="Label" type="Label" parent="." unique_id=1564814061]
+layout_mode = 0
+offset_right = 1155.0
+offset_bottom = 291.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 150
+text = "MOST BUILD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

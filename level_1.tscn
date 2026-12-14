@@ -1,0 +1,864 @@
+[gd_scene format=3 uid="uid://bc7axklka2535"]
+
+[ext_resource type="Texture2D" uid="uid://baodciayniofj" path="res://New Piskel-17.png" id="1_3hls8"]
+[ext_resource type="Script" uid="uid://cvhki55io1sfn" path="res://level_1.gd" id="1_bjebc"]
+[ext_resource type="Texture2D" uid="uid://dgr7qv0d84q5" path="res://New Piskel-21.png" id="2_hbghi"]
+[ext_resource type="Texture2D" uid="uid://b8kpnbbg6j4rg" path="res://New Piskel-15.png" id="3_hn12h"]
+[ext_resource type="Texture2D" uid="uid://d344fyjjbjx35" path="res://New Piskel-20.png" id="6_5hph3"]
+[ext_resource type="Script" uid="uid://c621crqqiwmtj" path="res://truck.gd" id="7_5rr72"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnh22"]
+size = Vector2(192.5, 113)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v1pyw"]
+size = Vector2(192, 113)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fhx1x"]
+size = Vector2(34, 3.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oinrw"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k7tjc"]
+size = Vector2(193, 271)
+
+[node name="level_1" type="Node2D" unique_id=472718112]
+script = ExtResource("1_bjebc")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=71580443]
+position = Vector2(290, 398)
+zoom = Vector2(2, 3)
+
+[node name="NewPiskel17" type="Sprite2D" parent="." unique_id=1572688535]
+position = Vector2(8, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel18" type="Sprite2D" parent="." unique_id=1780799787]
+position = Vector2(24, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel19" type="Sprite2D" parent="." unique_id=636854904]
+position = Vector2(40, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel20" type="Sprite2D" parent="." unique_id=1811423954]
+position = Vector2(56, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel21" type="Sprite2D" parent="." unique_id=804366807]
+position = Vector2(72, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel22" type="Sprite2D" parent="." unique_id=1949231186]
+position = Vector2(88, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel23" type="Sprite2D" parent="." unique_id=902350551]
+position = Vector2(104, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel24" type="Sprite2D" parent="." unique_id=853198100]
+position = Vector2(120, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel25" type="Sprite2D" parent="." unique_id=1338148180]
+position = Vector2(136, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel26" type="Sprite2D" parent="." unique_id=409299896]
+position = Vector2(152, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel27" type="Sprite2D" parent="." unique_id=542548061]
+position = Vector2(168, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel28" type="Sprite2D" parent="." unique_id=1182583477]
+position = Vector2(184, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel29" type="Sprite2D" parent="." unique_id=550771124]
+position = Vector2(8, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel30" type="Sprite2D" parent="." unique_id=767303971]
+position = Vector2(23, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel31" type="Sprite2D" parent="." unique_id=1520663662]
+position = Vector2(38, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel32" type="Sprite2D" parent="." unique_id=689954788]
+position = Vector2(54, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel33" type="Sprite2D" parent="." unique_id=81694564]
+position = Vector2(69, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel34" type="Sprite2D" parent="." unique_id=333344659]
+position = Vector2(84, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel35" type="Sprite2D" parent="." unique_id=253821227]
+position = Vector2(100, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel36" type="Sprite2D" parent="." unique_id=1959758491]
+position = Vector2(116, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel37" type="Sprite2D" parent="." unique_id=420533302]
+position = Vector2(132, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel38" type="Sprite2D" parent="." unique_id=95149177]
+position = Vector2(148, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel39" type="Sprite2D" parent="." unique_id=530194380]
+position = Vector2(164, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel40" type="Sprite2D" parent="." unique_id=1165630845]
+position = Vector2(180, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel41" type="Sprite2D" parent="." unique_id=613252905]
+position = Vector2(184, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel42" type="Sprite2D" parent="." unique_id=621519150]
+position = Vector2(8, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel43" type="Sprite2D" parent="." unique_id=2058366257]
+position = Vector2(23, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel44" type="Sprite2D" parent="." unique_id=1887046735]
+position = Vector2(38, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel45" type="Sprite2D" parent="." unique_id=1989564178]
+position = Vector2(54, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel46" type="Sprite2D" parent="." unique_id=382063175]
+position = Vector2(69, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel47" type="Sprite2D" parent="." unique_id=1326352338]
+position = Vector2(84, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel48" type="Sprite2D" parent="." unique_id=1047033368]
+position = Vector2(100, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel49" type="Sprite2D" parent="." unique_id=731317303]
+position = Vector2(116, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel50" type="Sprite2D" parent="." unique_id=160177790]
+position = Vector2(132, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel51" type="Sprite2D" parent="." unique_id=1522407046]
+position = Vector2(148, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel52" type="Sprite2D" parent="." unique_id=297607837]
+position = Vector2(164, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel53" type="Sprite2D" parent="." unique_id=770632365]
+position = Vector2(180, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel54" type="Sprite2D" parent="." unique_id=220786986]
+position = Vector2(184, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel55" type="Sprite2D" parent="." unique_id=1739226933]
+position = Vector2(8, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel56" type="Sprite2D" parent="." unique_id=337985954]
+position = Vector2(23, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel57" type="Sprite2D" parent="." unique_id=917418422]
+position = Vector2(38, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel58" type="Sprite2D" parent="." unique_id=236897378]
+position = Vector2(54, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel59" type="Sprite2D" parent="." unique_id=98578449]
+position = Vector2(69, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel60" type="Sprite2D" parent="." unique_id=1059125986]
+position = Vector2(84, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel61" type="Sprite2D" parent="." unique_id=1186249149]
+position = Vector2(100, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel62" type="Sprite2D" parent="." unique_id=626135842]
+position = Vector2(116, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel63" type="Sprite2D" parent="." unique_id=235931738]
+position = Vector2(132, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel64" type="Sprite2D" parent="." unique_id=401258040]
+position = Vector2(148, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel65" type="Sprite2D" parent="." unique_id=676227517]
+position = Vector2(164, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel66" type="Sprite2D" parent="." unique_id=210313388]
+position = Vector2(180, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel67" type="Sprite2D" parent="." unique_id=1447839265]
+position = Vector2(184, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel68" type="Sprite2D" parent="." unique_id=497983566]
+position = Vector2(8, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel69" type="Sprite2D" parent="." unique_id=707175556]
+position = Vector2(23, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel70" type="Sprite2D" parent="." unique_id=1599721448]
+position = Vector2(38, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel71" type="Sprite2D" parent="." unique_id=385619914]
+position = Vector2(54, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel72" type="Sprite2D" parent="." unique_id=1700424179]
+position = Vector2(69, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel73" type="Sprite2D" parent="." unique_id=664433841]
+position = Vector2(84, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel74" type="Sprite2D" parent="." unique_id=465712513]
+position = Vector2(100, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel75" type="Sprite2D" parent="." unique_id=2138469708]
+position = Vector2(116, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel76" type="Sprite2D" parent="." unique_id=74505828]
+position = Vector2(132, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel77" type="Sprite2D" parent="." unique_id=1195063277]
+position = Vector2(148, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel78" type="Sprite2D" parent="." unique_id=962155665]
+position = Vector2(164, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel79" type="Sprite2D" parent="." unique_id=1065601621]
+position = Vector2(180, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel80" type="Sprite2D" parent="." unique_id=525179011]
+position = Vector2(184, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel81" type="Sprite2D" parent="." unique_id=1064966259]
+position = Vector2(8, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel82" type="Sprite2D" parent="." unique_id=1427177569]
+position = Vector2(23, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel83" type="Sprite2D" parent="." unique_id=1484808139]
+position = Vector2(38, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel84" type="Sprite2D" parent="." unique_id=1337664917]
+position = Vector2(54, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel85" type="Sprite2D" parent="." unique_id=1661176257]
+position = Vector2(69, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel86" type="Sprite2D" parent="." unique_id=2138441540]
+position = Vector2(84, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel87" type="Sprite2D" parent="." unique_id=360485618]
+position = Vector2(100, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel88" type="Sprite2D" parent="." unique_id=1690152286]
+position = Vector2(116, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel89" type="Sprite2D" parent="." unique_id=137902210]
+position = Vector2(132, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel90" type="Sprite2D" parent="." unique_id=705663444]
+position = Vector2(148, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel91" type="Sprite2D" parent="." unique_id=139644712]
+position = Vector2(164, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel92" type="Sprite2D" parent="." unique_id=852046090]
+position = Vector2(180, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel93" type="Sprite2D" parent="." unique_id=1389374090]
+position = Vector2(184, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel94" type="Sprite2D" parent="." unique_id=2062227578]
+position = Vector2(8, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel95" type="Sprite2D" parent="." unique_id=1968341123]
+position = Vector2(23, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel96" type="Sprite2D" parent="." unique_id=580857617]
+position = Vector2(38, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel97" type="Sprite2D" parent="." unique_id=179930670]
+position = Vector2(54, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel98" type="Sprite2D" parent="." unique_id=42148394]
+position = Vector2(69, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel99" type="Sprite2D" parent="." unique_id=1660302291]
+position = Vector2(84, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel100" type="Sprite2D" parent="." unique_id=524393505]
+position = Vector2(100, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel101" type="Sprite2D" parent="." unique_id=453378425]
+position = Vector2(116, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel102" type="Sprite2D" parent="." unique_id=213731833]
+position = Vector2(132, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel103" type="Sprite2D" parent="." unique_id=1711672412]
+position = Vector2(148, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel104" type="Sprite2D" parent="." unique_id=628720807]
+position = Vector2(164, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel105" type="Sprite2D" parent="." unique_id=1547017385]
+position = Vector2(180, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel106" type="Sprite2D" parent="." unique_id=837732701]
+position = Vector2(184, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel107" type="Sprite2D" parent="." unique_id=1154048894]
+position = Vector2(394, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel108" type="Sprite2D" parent="." unique_id=1092561258]
+position = Vector2(410, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel109" type="Sprite2D" parent="." unique_id=833833147]
+position = Vector2(426, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel110" type="Sprite2D" parent="." unique_id=1422485169]
+position = Vector2(442, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel111" type="Sprite2D" parent="." unique_id=1352528751]
+position = Vector2(458, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel112" type="Sprite2D" parent="." unique_id=201058567]
+position = Vector2(474, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel113" type="Sprite2D" parent="." unique_id=5391115]
+position = Vector2(490, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel114" type="Sprite2D" parent="." unique_id=59361470]
+position = Vector2(506, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel115" type="Sprite2D" parent="." unique_id=1690360528]
+position = Vector2(522, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel116" type="Sprite2D" parent="." unique_id=1745959222]
+position = Vector2(538, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel117" type="Sprite2D" parent="." unique_id=1481688777]
+position = Vector2(554, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel118" type="Sprite2D" parent="." unique_id=1218285672]
+position = Vector2(570, 401)
+texture = ExtResource("1_3hls8")
+
+[node name="NewPiskel119" type="Sprite2D" parent="." unique_id=1341636586]
+position = Vector2(394, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel120" type="Sprite2D" parent="." unique_id=312511387]
+position = Vector2(409, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel121" type="Sprite2D" parent="." unique_id=1175417966]
+position = Vector2(424, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel122" type="Sprite2D" parent="." unique_id=473367636]
+position = Vector2(440, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel123" type="Sprite2D" parent="." unique_id=232462602]
+position = Vector2(455, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel124" type="Sprite2D" parent="." unique_id=1444403454]
+position = Vector2(470, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel125" type="Sprite2D" parent="." unique_id=1227925759]
+position = Vector2(486, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel126" type="Sprite2D" parent="." unique_id=1777237888]
+position = Vector2(502, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel127" type="Sprite2D" parent="." unique_id=1702624275]
+position = Vector2(518, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel128" type="Sprite2D" parent="." unique_id=648796378]
+position = Vector2(534, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel129" type="Sprite2D" parent="." unique_id=3862351]
+position = Vector2(550, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel130" type="Sprite2D" parent="." unique_id=1452656514]
+position = Vector2(566, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel131" type="Sprite2D" parent="." unique_id=785782733]
+position = Vector2(570, 417)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel132" type="Sprite2D" parent="." unique_id=2044788324]
+position = Vector2(394, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel133" type="Sprite2D" parent="." unique_id=224629033]
+position = Vector2(409, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel134" type="Sprite2D" parent="." unique_id=932758951]
+position = Vector2(424, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel135" type="Sprite2D" parent="." unique_id=1906463102]
+position = Vector2(440, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel136" type="Sprite2D" parent="." unique_id=210204181]
+position = Vector2(455, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel137" type="Sprite2D" parent="." unique_id=170231430]
+position = Vector2(470, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel138" type="Sprite2D" parent="." unique_id=280548527]
+position = Vector2(486, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel139" type="Sprite2D" parent="." unique_id=1515978295]
+position = Vector2(502, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel140" type="Sprite2D" parent="." unique_id=982331599]
+position = Vector2(518, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel141" type="Sprite2D" parent="." unique_id=969279434]
+position = Vector2(534, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel142" type="Sprite2D" parent="." unique_id=1987342341]
+position = Vector2(550, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel143" type="Sprite2D" parent="." unique_id=1718972607]
+position = Vector2(566, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel144" type="Sprite2D" parent="." unique_id=948955965]
+position = Vector2(570, 433)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel145" type="Sprite2D" parent="." unique_id=1052792195]
+position = Vector2(394, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel146" type="Sprite2D" parent="." unique_id=928246051]
+position = Vector2(409, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel147" type="Sprite2D" parent="." unique_id=1041279452]
+position = Vector2(424, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel148" type="Sprite2D" parent="." unique_id=875441667]
+position = Vector2(440, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel149" type="Sprite2D" parent="." unique_id=899529764]
+position = Vector2(455, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel150" type="Sprite2D" parent="." unique_id=1060934197]
+position = Vector2(470, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel151" type="Sprite2D" parent="." unique_id=2106713731]
+position = Vector2(486, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel152" type="Sprite2D" parent="." unique_id=1103699400]
+position = Vector2(502, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel153" type="Sprite2D" parent="." unique_id=2011791960]
+position = Vector2(518, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel154" type="Sprite2D" parent="." unique_id=406363212]
+position = Vector2(534, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel155" type="Sprite2D" parent="." unique_id=712959225]
+position = Vector2(550, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel156" type="Sprite2D" parent="." unique_id=713172872]
+position = Vector2(566, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel157" type="Sprite2D" parent="." unique_id=522981431]
+position = Vector2(570, 449)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel158" type="Sprite2D" parent="." unique_id=4331016]
+position = Vector2(394, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel159" type="Sprite2D" parent="." unique_id=1738361903]
+position = Vector2(409, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel160" type="Sprite2D" parent="." unique_id=295200600]
+position = Vector2(424, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel161" type="Sprite2D" parent="." unique_id=1174155924]
+position = Vector2(440, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel162" type="Sprite2D" parent="." unique_id=1312387534]
+position = Vector2(455, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel163" type="Sprite2D" parent="." unique_id=159899738]
+position = Vector2(470, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel164" type="Sprite2D" parent="." unique_id=106184462]
+position = Vector2(486, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel165" type="Sprite2D" parent="." unique_id=873557717]
+position = Vector2(502, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel166" type="Sprite2D" parent="." unique_id=1748072197]
+position = Vector2(518, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel167" type="Sprite2D" parent="." unique_id=906397712]
+position = Vector2(534, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel168" type="Sprite2D" parent="." unique_id=880265534]
+position = Vector2(550, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel169" type="Sprite2D" parent="." unique_id=1443197166]
+position = Vector2(566, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel170" type="Sprite2D" parent="." unique_id=922081262]
+position = Vector2(570, 465)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel171" type="Sprite2D" parent="." unique_id=1894395398]
+position = Vector2(394, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel172" type="Sprite2D" parent="." unique_id=214109359]
+position = Vector2(409, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel173" type="Sprite2D" parent="." unique_id=2131862225]
+position = Vector2(424, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel174" type="Sprite2D" parent="." unique_id=847520950]
+position = Vector2(440, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel175" type="Sprite2D" parent="." unique_id=175735353]
+position = Vector2(455, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel176" type="Sprite2D" parent="." unique_id=1300281298]
+position = Vector2(470, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel177" type="Sprite2D" parent="." unique_id=329574634]
+position = Vector2(486, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel178" type="Sprite2D" parent="." unique_id=317317276]
+position = Vector2(502, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel179" type="Sprite2D" parent="." unique_id=301651972]
+position = Vector2(518, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel180" type="Sprite2D" parent="." unique_id=1968696372]
+position = Vector2(534, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel181" type="Sprite2D" parent="." unique_id=1397674441]
+position = Vector2(550, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel182" type="Sprite2D" parent="." unique_id=922329782]
+position = Vector2(566, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel183" type="Sprite2D" parent="." unique_id=1956071845]
+position = Vector2(570, 481)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel184" type="Sprite2D" parent="." unique_id=496001203]
+position = Vector2(394, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel185" type="Sprite2D" parent="." unique_id=1868875240]
+position = Vector2(409, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel186" type="Sprite2D" parent="." unique_id=1841951606]
+position = Vector2(424, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel187" type="Sprite2D" parent="." unique_id=213138434]
+position = Vector2(440, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel188" type="Sprite2D" parent="." unique_id=670303653]
+position = Vector2(455, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel189" type="Sprite2D" parent="." unique_id=1719410707]
+position = Vector2(470, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel190" type="Sprite2D" parent="." unique_id=455339569]
+position = Vector2(486, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel191" type="Sprite2D" parent="." unique_id=1739526858]
+position = Vector2(502, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel192" type="Sprite2D" parent="." unique_id=130998683]
+position = Vector2(518, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel193" type="Sprite2D" parent="." unique_id=756584426]
+position = Vector2(534, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel194" type="Sprite2D" parent="." unique_id=478083025]
+position = Vector2(550, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel195" type="Sprite2D" parent="." unique_id=1951117262]
+position = Vector2(566, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel196" type="Sprite2D" parent="." unique_id=1759970083]
+position = Vector2(570, 497)
+texture = ExtResource("2_hbghi")
+
+[node name="NewPiskel215" type="Sprite2D" parent="." unique_id=760261794]
+position = Vector2(497.00003, 381)
+scale = Vector2(3, 3)
+texture = ExtResource("6_5hph3")
+
+[node name="left" type="StaticBody2D" parent="." unique_id=766248483]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="left" unique_id=657434766]
+position = Vector2(95.75, 449.5)
+shape = SubResource("RectangleShape2D_bnh22")
+
+[node name="right" type="StaticBody2D" parent="." unique_id=1947179580]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="right" unique_id=1604065843]
+position = Vector2(482, 449.5)
+shape = SubResource("RectangleShape2D_v1pyw")
+
+[node name="truck" type="CharacterBody2D" parent="." unique_id=1850370776]
+script = ExtResource("7_5rr72")
+
+[node name="NewPiskel15" type="Sprite2D" parent="truck" unique_id=1230773733]
+position = Vector2(31, 386)
+scale = Vector2(1.5, 1)
+texture = ExtResource("3_hn12h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="truck" unique_id=2138823315]
+position = Vector2(32, 391.125)
+shape = SubResource("RectangleShape2D_fhx1x")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2018528817]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1253045310]
+offset_left = 4.0
+offset_top = 1.0
+offset_right = 131.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 40
+text = "TEST"
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=1724750941]
+offset_left = 222.0
+offset_top = 1.0
+offset_right = 349.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 40
+text = "RESTART"
+
+[node name="Button3" type="Button" parent="CanvasLayer" unique_id=774480019]
+offset_left = 224.0
+offset_top = 87.0
+offset_right = 399.0
+offset_bottom = 162.0
+theme_override_font_sizes/font_size = 40
+toggle_mode = true
+text = "DELETE"
+
+[node name="Button4" type="Button" parent="CanvasLayer" unique_id=2140734993]
+offset_left = 404.0
+offset_top = 1.0
+offset_right = 579.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 40
+toggle_mode = true
+text = "BEAM"
+
+[node name="Button5" type="Button" parent="CanvasLayer" unique_id=885175007]
+offset_left = 967.0
+offset_top = 1.0000005
+offset_right = 1154.0
+offset_bottom = 79.0
+scale = Vector2(0.98156905, 1.0749103)
+theme_override_font_sizes/font_size = 60
+text = "MENU"
+
+[node name="finish" type="Area2D" parent="." unique_id=199351466]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="finish" unique_id=878919633]
+position = Vector2(497, 381)
+shape = SubResource("RectangleShape2D_oinrw")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1235246245]
+
+[node name="Panel" type="Panel" parent="CanvasLayer2" unique_id=665179848]
+offset_left = 585.0
+offset_right = 710.0
+offset_bottom = 75.0
+
+[node name="Label" type="Label" parent="CanvasLayer2/Panel" unique_id=1231403277]
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 74.0
+theme_override_font_sizes/font_size = 50
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1721665338]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=465308674]
+position = Vector2(288.5, 370)
+shape = SubResource("RectangleShape2D_k7tjc")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=419715194]
+position = Vector2(192, 412)
+
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button" to="truck" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button5" to="." method="_on_button_5_pressed"]
+[connection signal="body_entered" from="finish" to="truck" method="_on_finish_body_entered"]
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

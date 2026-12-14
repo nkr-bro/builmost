@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://3nb17qnx3moo"]
+
+[ext_resource type="Script" uid="uid://c1l703ajo356a" path="res://win.gd" id="1_hgi8f"]
+[ext_resource type="Texture2D" uid="uid://fvjiqcwcpwc2" path="res://New Piskel-16.png" id="1_wao2c"]
+
+[node name="win" type="Control" unique_id=1000518362]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hgi8f")
+
+[node name="NewPiskel16" type="Sprite2D" parent="." unique_id=1518049434]
+texture_filter = 1
+position = Vector2(576.5, 324.5)
+scale = Vector2(143.875, 81.125)
+texture = ExtResource("1_wao2c")
+
+[node name="Label" type="Label" parent="." unique_id=94906666]
+layout_mode = 0
+offset_right = 1154.0
+offset_bottom = 308.0
+theme_override_font_sizes/font_size = 200
+text = "YOU WIN !!!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1443776242]
+layout_mode = 0
+offset_left = 142.0
+offset_top = 346.0
+offset_right = 1013.0
+offset_bottom = 570.0
+theme_override_font_sizes/font_size = 150
+text = "MENU"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
